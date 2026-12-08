@@ -1,0 +1,26 @@
+/* Harbor Lights page chrome: dark harbour night around the pitch. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #07130d;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1f16;
+  border-radius: 8px;
+  cursor: crosshair;
+}
+#hint {
+  margin: 10px 4px 0;
+  color: #94a3b8;
+  font-size: 13px;
+  text-align: center;
+}
